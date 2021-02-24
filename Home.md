@@ -46,8 +46,22 @@ List/Trash_Boxd >>> rmで削除されたディレクトリが圧縮されて集�
 
 ### 今後の方針
 
-search_file > 拡張子検索の追加<br>
+menu.sh > ファイル検索で、拡張子検索の追加<br>
 subfield.sh > rename機能の追加<br>
 menu.sh > ファイル検索中の進捗%の表示<br>
+sh > 矢印キーでもカーソル操作できるようにする<br>
+sh > ファイルの表示可能数を増やす<br>
+display.sh > 数字入力でもディレクトリ移動できるようにする<br>
+subfield.sh -> display.sh > カーソルのnumを記憶<br>
+menu.sh > ファイル検索で特定のパス名を除外する機能を追加<br>
+menu.sh > ファイル検索で、複数キーワードを指定して検索する機能を追加<br>
+display.sh > ファイル一覧でピリオドとファイル名の間に空白を入れる<br>
+
+
+
+
+
+
+
 
 
