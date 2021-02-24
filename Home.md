@@ -48,4 +48,6 @@ List/Trash_Boxd >>> rmで削除されたディレクトリが圧縮されて集�
 
 search_file > 拡張子検索の追加<br>
 subfield.sh > rename機能の追加<br>
+menu.sh > ファイル検索中の進捗%の表示<br>
+
 
