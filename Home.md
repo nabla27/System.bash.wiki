@@ -54,6 +54,8 @@ menu.sh > ファイル検索で、複数キーワードを指定して検索す�
 subfield.sh > 空のディレクトリ時の選択画面を追加<br>
 subfield.sh > ディレクトリ、通常ファイル以外のファイルに対応<br>
 mene.sh > ディレクトリの移動履歴を閲覧できる機能を追加<br>
+subfield.sh > renameでexitを認識<br>
+display.sh > コマンドラインモード。入力後readで待機させる。<br>
 
 
 
