@@ -48,14 +48,14 @@ List/Trash_Boxd >>> rmで削除されたディレクトリが圧縮されて集�
 
 menu.sh > ファイル検索中の進捗%の表示<br>
 sh > 矢印キーでもカーソル操作できるようにする<br>
-display.sh > 数字入力でもディレクトリ移動できるようにする<br>
 menu.sh > ファイル検索で特定のパス名を除外する機能を追加<br>
 menu.sh > ファイル検索で、複数キーワードを指定して検索する機能を追加<br>
 subfield.sh > 空のディレクトリ時の選択画面を追加<br>
 subfield.sh > ディレクトリ、通常ファイル以外のファイルに対応<br>
 mene.sh > ディレクトリの移動履歴を閲覧できる機能を追加<br>
 subfield.sh > renameでexitを認識<br>
-display.sh > コマンドラインモード。入力後readで待機させる。<br>
+menu.sh > Setting画面の追加。表示フォルダー数の変更など<br>
+
 
 
 
