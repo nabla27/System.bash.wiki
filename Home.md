@@ -44,6 +44,7 @@ List/list_menu >>> メニューモードの表示画面。<br>
 List/CMD.list/cmd.bash >>> bashのコマンド一覧。<br>
 List/Trash_Boxf >>> rmで削除されたファイルが圧縮されて集められるゴミ箱。<br>
 List/Trash_Boxd >>> rmで削除されたディレクトリが圧縮されて集められるゴミ箱。<br>
+List/Setting >>> menuモードから設定できる数値を記憶。<br>
 
 ### 方針
 
@@ -54,9 +55,6 @@ menu.sh > ファイル検索で、複数キーワードを指定して検索す�
 subfield.sh > 空のディレクトリ時の選択画面を追加<br>
 subfield.sh > ディレクトリ、通常ファイル以外のファイルに対応<br>
 mene.sh > ディレクトリの移動履歴を閲覧できる機能を追加<br>
-subfield.sh > renameでexitを認識<br>
-menu.sh > Setting画面の追加。表示フォルダー数の変更など<br>
-sh > 出力を色付け<br>
 
 
 
