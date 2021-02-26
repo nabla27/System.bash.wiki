@@ -56,6 +56,8 @@ subfield.sh > ディレクトリ、通常ファイル以外のファイルに対
 mene.sh > ディレクトリの移動履歴を閲覧できる機能を追加<br>
 subfield.sh > renameでexitを認識<br>
 menu.sh > Setting画面の追加。表示フォルダー数の変更など<br>
+sh > 出力を色付け<br>
+
 
 
 
