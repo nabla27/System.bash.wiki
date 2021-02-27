@@ -4,7 +4,7 @@ System.bash/System_ver3
 
 ### パスの設定
 
-各shファイル(main.sh, display.sh, subfield.sh, menu.sh, ...) 内の先頭に記述されている変数 PATH_ をこの System_ver3 が存在するパスに設定する必要がある。<br>
+main.sh内の先頭に記述されている変数 PATH_ をこの System_ver3 が存在するパスに設定する必要がある。<br>
 例えば、homeディレクトリ内のユーザー名"default"内にSystem_ver3を置いているとき、<br>
 PATH_="/home/default/System_ver3"<br>
 とパスを設定する。<br>
@@ -45,18 +45,6 @@ List/CMD.list/cmd.bash >>> bashのコマンド一覧。<br>
 List/Trash_Boxf >>> rmで削除されたファイルが圧縮されて集められるゴミ箱。<br>
 List/Trash_Boxd >>> rmで削除されたディレクトリが圧縮されて集められるゴミ箱。<br>
 List/Setting >>> menuモードから設定できる数値を記憶。<br>
-
-### 方針
-
-menu.sh > ファイル検索中の進捗%の表示<br>
-sh > 矢印キーでもカーソル操作できるようにする<br>
-menu.sh > ファイル検索で特定のパス名を除外する機能を追加<br>
-menu.sh > ファイル検索で、複数キーワードを指定して検索する機能を追加<br>
-subfield.sh > 空のディレクトリ時の選択画面を追加<br>
-subfield.sh > ディレクトリ、通常ファイル以外のファイルに対応<br>
-mene.sh > ディレクトリの移動履歴を閲覧できる機能を追加<br>
-
-
 
 
 
